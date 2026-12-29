@@ -1,0 +1,28 @@
+# Hi, I'm Ibrahim Ali Murad Al Bulshi
+
+Final-year **B.Tech in AI & Data Science** student at the **University of Technology and Applied Sciences (UTAS), Muscat** (GPA 3.3/4.0, Expected June 2027).  
+Open to **remote worldwide or international internships, part-time, contract, and entry-level roles** in **Software Engineering, Backend/Full-Stack, AI/ML, Data Engineering, and Linux/Systems**.
+
+- **Email:** `tizx2tr3ip@gmail.com`
+- **LinkedIn:** [Ibrahim Al Bulshi](https://www.linkedin.com/in/%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85-%D8%A7%D9%84%D8%A8%D9%84%D9%88%D8%B4%D9%8A-2b1043396/)
+
+---
+
+## Featured Open-Source Projects
+
+| Project | Focus | Stack | Measured Highlights |
+| :--- | :--- | :--- | :--- |
+| **[LLMGate](https://github.com/duneborn/llmgate)** | Cost-Aware ML LLM Router, Semantic Cache & Control Plane | Python, FastAPI, React 19, TypeScript, SQLite WAL, Redis, Docker | 1.41 ms CPU router (`0.9657` ROC-AUC on 8k prompts), ~50% est. cost savings, 47.5% offload on live Ollama while keeping 100% GSM8K accuracy |
+| **[HealPipe](https://github.com/duneborn/healpipe)** | Self-Healing Streaming Medallion ETL Lakehouse | Python, Apache Airflow 3.0, PyArrow Parquet, DuckDB, Pydantic v2 | 653,900 real Yelp rows streamed at 2,654 rows/s in flat ~577 MB RAM; 4.89 ms DuckDB pruned OLAP scans; 100% DLQ fault recall |
+| **[PrefLab](https://github.com/duneborn/preflab)** | RLHF / DPO Dataset Auditing & MinHash LSH Deduplication | Python, NumPy, SciPy, scikit-learn, PyArrow Parquet | Audited 173,659 preference pairs (HH-RLHF & Orca-DPO); removed 681 near-duplicate clusters in O(N) time with zero cross-split leakage |
+| **[RAGCheck](https://github.com/duneborn/ragcheck)** | Hybrid Retrieval & Claim-Level Faithfulness Workbench | Python, React 19, TypeScript, Okapi BM25, Ollama | Benchmarked on 1,204 SQuAD v2 passages & 2,000 queries (`92.9%` Recall@5, `0.8745` NDCG@10 at 12.53 ms p50) |
+| **[CDCStream](https://github.com/duneborn/cdcstream)** | Real-Time Change Data Capture & WebSocket Control Plane | PostgreSQL 16 WAL, Debezium, Kafka KRaft, Python, WebSockets, Docker | Idempotent LSN-watermark consumer, Dead-Letter Topic isolation, SHA-256 replica consistency verifier |
+
+---
+
+## Core Tech Stack
+
+- **Languages:** Python, TypeScript, JavaScript, SQL, HTML5, CSS3
+- **Web & Backend:** FastAPI, React, REST APIs, Server-Sent Events (SSE), WebSockets, PostgreSQL, SQLite, Redis, Pydantic
+- **AI, ML & Data:** scikit-learn, PyTorch, TensorFlow/Keras, HuggingFace Datasets, NumPy, Pandas, SciPy, Ollama, DuckDB, PyArrow/Parquet, Apache Airflow
+- **Tools & Infra:** Git, GitHub Actions (CI/CD), Pytest, Docker, Linux
