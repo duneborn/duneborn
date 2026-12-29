@@ -20,6 +20,12 @@ Open to **remote worldwide or international internships, part-time, contract, an
 
 ---
 
+## Open-Source Contributions
+
+- **[XMCesari/drawpyo#194](https://github.com/XMCesari/drawpyo/pull/194) (Merged):** Fixed a macOS POSIX path-handling test failure (`NotADirectoryError` on trailing slash) in `tests/file_test.py` while preserving file-integrity assertions and passing `black` & CI checks.
+
+---
+
 ## Core Tech Stack
 
 - **Languages:** Python, TypeScript, JavaScript, SQL, HTML5, CSS3
