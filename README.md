@@ -1,10 +1,10 @@
-# Hi, I'm Ibrahim Ali Murad Al Bulshi
+# Hi, I'm Ibrahim 
 
-Final-year **B.Tech in AI & Data Science** student at the **University of Technology and Applied Sciences (UTAS), Muscat** (GPA 3.3/4.0, Expected June 2027).  
-Open to **remote worldwide or international internships, part-time, contract, and entry-level roles** in **Software Engineering, Backend/Full-Stack, AI/ML, Data Engineering, and Linux/Systems**.
+
+Open to  in **Software Engineering, Backend/Full-Stack, AI/ML, Data Engineering, and Linux/Systems**.
 
 - **Email:** `tizx2tr3ip@gmail.com`
-- **LinkedIn:** [Ibrahim Al Bulshi](https://www.linkedin.com/in/%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85-%D8%A7%D9%84%D8%A8%D9%84%D9%88%D8%B4%D9%8A-2b1043396/)
+- **LinkedIn:** (https://www.linkedin.com/in/%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85-%D8%A7%D9%84%D8%A8%D9%84%D9%88%D8%B4%D9%8A-2b1043396/)
 
 ---
 
