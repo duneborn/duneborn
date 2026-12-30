@@ -22,6 +22,7 @@ Open to  in **Software Engineering, Backend/Full-Stack, AI/ML, Data Engineering,
 
 ## Open-Source Contributions
 
+- **[vprusso/toqito#2353](https://github.com/vprusso/toqito/pull/2353) (Merged):** Added parametrized regression coverage for non-Alice/Bob single-symbol indexing in `_word_to_p_cg_index`, passing Codecov & CI.
 - **[OpenAgentHQ/openagent-eval#549](https://github.com/OpenAgentHQ/openagent-eval/pull/549) (Merged):** Updated Gemini LLM provider docstring examples to call `generate_with_usage()` matching `LLMResponse`, added changelog fragment, and passed Python 3.11/3.12 CI.
 - **[XMCesari/drawpyo#194](https://github.com/XMCesari/drawpyo/pull/194) (Merged):** Fixed a macOS POSIX path-handling test failure (`NotADirectoryError` on trailing slash) in `tests/file_test.py` while preserving file-integrity assertions and passing `black` & CI checks.
 
