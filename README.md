@@ -22,6 +22,7 @@ Open to **remote worldwide or international internships, part-time, contract, an
 
 ## Open-Source Contributions
 
+- **[OpenAgentHQ/openagent-eval#549](https://github.com/OpenAgentHQ/openagent-eval/pull/549) (Merged):** Updated Gemini LLM provider docstring examples to call `generate_with_usage()` matching `LLMResponse`, added changelog fragment, and passed Python 3.11/3.12 CI.
 - **[XMCesari/drawpyo#194](https://github.com/XMCesari/drawpyo/pull/194) (Merged):** Fixed a macOS POSIX path-handling test failure (`NotADirectoryError` on trailing slash) in `tests/file_test.py` while preserving file-integrity assertions and passing `black` & CI checks.
 
 ---
