@@ -37,4 +37,7 @@ Open to  in **Software Engineering, Backend/Full-Stack, AI/ML, Data Engineering,
 - **AI, ML & Data:** scikit-learn, PyTorch, TensorFlow/Keras, HuggingFace Datasets, NumPy, Pandas, SciPy, Ollama, DuckDB, PyArrow/Parquet, Apache Airflow
 - **Tools & Infra:** Git, GitHub Actions (CI/CD), Pytest, Docker, Linux
 
+- [**FSM-JSON-Decoder**](https://github.com/duneborn/fsm-json-decoder) — Token-masking Deterministic Finite-State Machine (FSM) constrained JSON decoder (**100.0% valid JSON** vs. 57.67% baseline, 2.95 ms p95, green CI).
+- [**Modbus-RTU-Lab**](https://github.com/duneborn/modbus-rtu-lab) — Binary Modbus RTU/TCP engine (CRC-16), 4-way IEEE-754 float32 word-swap codec, virtual PLC & fuzzer (**24.5k frames/s**, **0 crashes** across 1,000 fuzz cases, green CI).
+- [**Alarm-Storm-RCA**](https://github.com/duneborn/alarm-storm-rca) — Causal-graph telecom alarm-storm RCA (**611 alarms → 1 root cause**, **99.84% compression** in 2.35 ms) & guarded auto-remediation state machine (green CI).
 - [**Arabic-RAG-Bench**](https://github.com/duneborn/arabic-rag-bench) — Reproducible Arabic + English RAG retrieval & groundedness benchmark (noisy-Arabic MRR **0.2259 → 1.0000**, Hybrid RRF **0.9861 MRR / 96.3% Recall@3**, green Python 3.11/3.12 CI).
