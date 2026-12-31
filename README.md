@@ -36,3 +36,5 @@ Open to  in **Software Engineering, Backend/Full-Stack, AI/ML, Data Engineering,
 - **Web & Backend:** FastAPI, React, REST APIs, Server-Sent Events (SSE), WebSockets, PostgreSQL, SQLite, Redis, Pydantic
 - **AI, ML & Data:** scikit-learn, PyTorch, TensorFlow/Keras, HuggingFace Datasets, NumPy, Pandas, SciPy, Ollama, DuckDB, PyArrow/Parquet, Apache Airflow
 - **Tools & Infra:** Git, GitHub Actions (CI/CD), Pytest, Docker, Linux
+
+- [**Arabic-RAG-Bench**](https://github.com/duneborn/arabic-rag-bench) — Reproducible Arabic + English RAG retrieval & groundedness benchmark (noisy-Arabic MRR **0.2259 → 1.0000**, Hybrid RRF **0.9861 MRR / 96.3% Recall@3**, green Python 3.11/3.12 CI).
