@@ -22,6 +22,8 @@ Open to  in **Software Engineering, Backend/Full-Stack, AI/ML, Data Engineering,
 
 ## Open-Source Contributions
 
+- [**AOSSIE-Org/Gitcord-GithubDiscordBot #440**](https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot/pull/440) — Normalized naive datetime inputs in `format_relative_time` *(MERGED)*.
+- [**cubrid-lab/pycubrid #1456**](https://github.com/cubrid-lab/pycubrid/pull/1456) — Fixed failing `DBAPIType` assertion in English/Korean docs & `llms-full.txt` *(MERGED)*.
 - [**cubrid-lab/pycubrid #1452**](https://github.com/cubrid-lab/pycubrid/pull/1452) — Surfaced child subprocess stderr on benchmark script failure + offline regression tests *(MERGED)*.
 - [**cubrid-lab/pycubrid #1451**](https://github.com/cubrid-lab/pycubrid/pull/1451) — Added positive-integer `--rows` validation + 2 offline pytest suites for measurement scripts *(MERGED)*.
 - **[cubrid-lab/pycubrid#1413](https://github.com/cubrid-lab/pycubrid/pull/1413) (Merged):** Added shared pre-broker LOB type validation in `Lob.create()` & `Connection.create_lob()` before network I/O (38 tests, `ruff`, `mypy` & CI pass).
