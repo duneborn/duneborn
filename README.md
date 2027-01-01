@@ -22,6 +22,7 @@ Open to  in **Software Engineering, Backend/Full-Stack, AI/ML, Data Engineering,
 
 ## Open-Source Contributions
 
+- [**cubrid-lab/pycubrid #1452**](https://github.com/cubrid-lab/pycubrid/pull/1452) — Surfaced child subprocess stderr on benchmark script failure + offline regression tests *(MERGED)*.
 - [**cubrid-lab/pycubrid #1451**](https://github.com/cubrid-lab/pycubrid/pull/1451) — Added positive-integer `--rows` validation + 2 offline pytest suites for measurement scripts *(MERGED)*.
 - **[cubrid-lab/pycubrid#1413](https://github.com/cubrid-lab/pycubrid/pull/1413) (Merged):** Added shared pre-broker LOB type validation in `Lob.create()` & `Connection.create_lob()` before network I/O (38 tests, `ruff`, `mypy` & CI pass).
 - **[OpenAgentHQ/openagent-eval#694](https://github.com/OpenAgentHQ/openagent-eval/pull/694) (Merged):** Replaced flaky wall-clock concurrency test with deterministic `threading.Barrier` synchronization check in `test_agent_pipeline.py`.
