@@ -22,6 +22,9 @@ Open to  in **Software Engineering, Backend/Full-Stack, AI/ML, Data Engineering,
 
 ## Open-Source Contributions
 
+- [**IkarusAILabs/SafeAI #697**](https://github.com/IkarusAILabs/SafeAI/pull/697) — Added zero-dependency JSONC comment & trailing-comma parsing in `MCPAnalyzer._parse_config()` + unit tests *(MERGED)*.
+- [**cubrid-lab/pycubrid #1465**](https://github.com/cubrid-lab/pycubrid/pull/1465) — Documented `nextset()` raising `NotSupportedError` across English/Korean API/PRD docs & `llms-full.txt` *(MERGED)*.
+- [**cubrid-lab/pycubrid #1464**](https://github.com/cubrid-lab/pycubrid/pull/1464) — Clarified `fetchone()` raises `InterfaceError` after non-SELECT across English/Korean troubleshooting docs & `llms-full.txt` *(MERGED)*.
 - [**AOSSIE-Org/Gitcord-GithubDiscordBot #440**](https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot/pull/440) — Normalized naive datetime inputs in `format_relative_time` *(MERGED)*.
 - [**cubrid-lab/pycubrid #1456**](https://github.com/cubrid-lab/pycubrid/pull/1456) — Fixed failing `DBAPIType` assertion in English/Korean docs & `llms-full.txt` *(MERGED)*.
 - [**cubrid-lab/pycubrid #1452**](https://github.com/cubrid-lab/pycubrid/pull/1452) — Surfaced child subprocess stderr on benchmark script failure + offline regression tests *(MERGED)*.
