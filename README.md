@@ -22,6 +22,7 @@ Open to  in **Software Engineering, Backend/Full-Stack, AI/ML, Data Engineering,
 
 ## Open-Source Contributions
 
+- [**IkarusAILabs/SafeAI #707**](https://github.com/IkarusAILabs/SafeAI/pull/707) — Added ClickHouse sync/async/module-level client attribution (`databases: write`) in `tool_bodies.py` + 5 unit tests *(MERGED)*.
 - [**cubrid-lab/pycubrid #1474**](https://github.com/cubrid-lab/pycubrid/pull/1474) — Added all 4 time zone types to the `DATETIME` Type Objects row across EN/KO API docs & `llms-full.txt` *(MERGED)*.
 - [**IkarusAILabs/SafeAI #697**](https://github.com/IkarusAILabs/SafeAI/pull/697) — Added zero-dependency JSONC comment & trailing-comma parsing in `MCPAnalyzer._parse_config()` + unit tests *(MERGED)*.
 - [**cubrid-lab/pycubrid #1465**](https://github.com/cubrid-lab/pycubrid/pull/1465) — Documented `nextset()` raising `NotSupportedError` across English/Korean API/PRD docs & `llms-full.txt` *(MERGED)*.
