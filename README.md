@@ -22,6 +22,7 @@ Open to  in **Software Engineering, Backend/Full-Stack, AI/ML, Data Engineering,
 
 ## Open-Source Contributions
 
+- [**cubrid-lab/pycubrid #1474**](https://github.com/cubrid-lab/pycubrid/pull/1474) — Added all 4 time zone types to the `DATETIME` Type Objects row across EN/KO API docs & `llms-full.txt` *(MERGED)*.
 - [**IkarusAILabs/SafeAI #697**](https://github.com/IkarusAILabs/SafeAI/pull/697) — Added zero-dependency JSONC comment & trailing-comma parsing in `MCPAnalyzer._parse_config()` + unit tests *(MERGED)*.
 - [**cubrid-lab/pycubrid #1465**](https://github.com/cubrid-lab/pycubrid/pull/1465) — Documented `nextset()` raising `NotSupportedError` across English/Korean API/PRD docs & `llms-full.txt` *(MERGED)*.
 - [**cubrid-lab/pycubrid #1464**](https://github.com/cubrid-lab/pycubrid/pull/1464) — Clarified `fetchone()` raises `InterfaceError` after non-SELECT across English/Korean troubleshooting docs & `llms-full.txt` *(MERGED)*.
